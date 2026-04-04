@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.loginController">
+   <children>
+      <Label layoutX="225.0" layoutY="32.0" prefHeight="18.0" prefWidth="122.0" text="Login " />
+      <Label layoutX="53.0" layoutY="88.0" prefHeight="18.0" prefWidth="122.0" text="User ID " />
+      <Label layoutX="53.0" layoutY="142.0" prefHeight="18.0" prefWidth="122.0" text="Password " />
+      <Button layoutX="234.0" layoutY="256.0" mnemonicParsing="false" onAction="#LoginOnClick" text="Login " />
+      <Button layoutX="466.0" layoutY="256.0" mnemonicParsing="false" onAction="#createaccountOnClick" text="Create Account " />
+      <TextField fx:id="useridTF" layoutX="160.0" layoutY="85.0" />
+      <TextField fx:id="passwordTF" layoutX="159.0" layoutY="138.0" />
+      <Label layoutX="371.0" layoutY="228.0" prefHeight="18.0" prefWidth="290.0" text="Donot have an account ? Create account " />
+   </children>
+</AnchorPane>
