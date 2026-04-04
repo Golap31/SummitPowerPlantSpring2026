@@ -9,7 +9,6 @@
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 
-
 <AnchorPane prefHeight="538.0" prefWidth="712.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.PlantManager.FaultyreportsController">
    <children>
       <Label layoutX="231.0" layoutY="14.0" prefHeight="18.0" prefWidth="86.0" text="Faulty reports " />
@@ -22,7 +21,7 @@
       <TextField fx:id="reportidTF" layoutX="92.0" layoutY="58.0" />
       <TextField fx:id="unitidTF" layoutX="92.0" layoutY="94.0" />
       <TextField fx:id="descriptionTF" layoutX="327.0" layoutY="122.0" />
-      <ComboBox fx:id="severityTF" layoutX="326.0" layoutY="48.0" prefWidth="150.0" />
+      <ComboBox fx:id="severityCB" layoutX="326.0" layoutY="48.0" prefWidth="150.0" />
       <DatePicker fx:id="reportdateDP" layoutX="327.0" layoutY="85.0" />
       <TableView fx:id="reportsTV" layoutX="59.0" layoutY="269.0" prefHeight="200.0" prefWidth="450.0">
         <columns>

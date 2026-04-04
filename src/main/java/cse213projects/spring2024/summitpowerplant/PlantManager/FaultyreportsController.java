@@ -22,11 +22,11 @@ public class FaultyreportsController
     @javafx.fxml.FXML
     private TextField descriptionTF;
     @javafx.fxml.FXML
-    private ComboBox severityTF;
-    @javafx.fxml.FXML
     private TableColumn reportdateTC;
     @javafx.fxml.FXML
     private TableColumn descriptionTC;
+    @javafx.fxml.FXML
+    private ComboBox severityCB;
 
     @javafx.fxml.FXML
     public void initialize() {

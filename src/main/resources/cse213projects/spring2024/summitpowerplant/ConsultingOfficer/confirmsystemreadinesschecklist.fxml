@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="643.0" prefWidth="772.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.ConsultingOfficer.ConfirmsystemreadinesschecklistController">
+   <children>
+      <Label layoutX="201.0" layoutY="27.0" prefHeight="18.0" prefWidth="154.0" text="System Readiness Checklist" />
+      <Label layoutX="46.0" layoutY="67.0" prefHeight="18.0" prefWidth="77.0" text="Checklist ID" />
+      <Label layoutX="46.0" layoutY="134.0" prefHeight="18.0" prefWidth="90.0" text="System Online" />
+      <Label layoutX="374.0" layoutY="66.0" prefHeight="18.0" prefWidth="154.0" text="Communication Active ?" />
+      <Label layoutX="374.0" layoutY="114.0" prefHeight="18.0" prefWidth="154.0" text="Checked On " />
+      <Label layoutX="374.0" layoutY="165.0" prefHeight="18.0" prefWidth="154.0" />
+      <Button layoutX="220.0" layoutY="200.0" mnemonicParsing="false" onAction="#confirmOnAction" prefHeight="26.0" prefWidth="90.0" text="Confirm " />
+      <Label fx:id="ouputlabel" layoutX="77.0" layoutY="259.0" prefHeight="105.0" prefWidth="186.0" style="-fx-background-color: blue;" />
+      <Label layoutX="374.0" layoutY="165.0" prefHeight="18.0" prefWidth="154.0" text="Back Up Available" />
+      <TextField fx:id="checklistidTF" layoutX="129.0" layoutY="63.0" />
+      <ComboBox fx:id="systemonlineCB" layoutX="145.0" layoutY="131.0" prefWidth="150.0" />
+      <ComboBox fx:id="communicationactiveCB" layoutX="568.0" layoutY="62.0" prefWidth="150.0" />
+      <ComboBox fx:id="checkedonCB" layoutX="568.0" layoutY="110.0" prefWidth="150.0" />
+      <ComboBox fx:id="backupavailableCB" layoutX="568.0" layoutY="161.0" prefWidth="150.0" />
+      <Label fx:id="resultlabel" layoutX="366.0" layoutY="250.0" prefHeight="105.0" prefWidth="186.0" style="-fx-background-color: blue;" />
+   </children>
+</AnchorPane>
