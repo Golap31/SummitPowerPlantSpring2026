@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.powercompany_2430798.QualityControlOfficer.Controller.QualityInspectionHistoryController">
+   <children>
+      <TableView fx:id="tableItem" layoutX="94.0" layoutY="78.0" prefHeight="200.0" prefWidth="437.0">
+         <columns>
+            <TableColumn fx:id="collItemId" prefWidth="50.6666898727417" text="Item Id" />
+            <TableColumn fx:id="collItemName" prefWidth="71.33333969116211" text="Item Name" />
+            <TableColumn fx:id="collofficerId" prefWidth="97.33331298828125" text="Officer Id" />
+            <TableColumn fx:id="collInspectionDate" prefWidth="100.66668701171875" text="Inspection Date" />
+            <TableColumn fx:id="collQualityStatus" minWidth="0.0" prefWidth="114.66668701171875" text="Quality Status" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>

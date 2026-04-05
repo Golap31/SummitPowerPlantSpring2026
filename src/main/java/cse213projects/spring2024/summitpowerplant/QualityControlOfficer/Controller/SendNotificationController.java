@@ -1,0 +1,27 @@
+package com.example.powercompany_2430798.QualityControlOfficer.Controller;
+
+public class SendNotificationController
+{
+    @javafx.fxml.FXML
+    private TextArea txtMSG;
+    @javafx.fxml.FXML
+    private TextField txtSubject;
+    @javafx.fxml.FXML
+    private ComboBox cmbReciverId;
+    @javafx.fxml.FXML
+    private ComboBox cmbItemId;
+    @javafx.fxml.FXML
+    private DatePicker dateNotification;
+
+    @javafx.fxml.FXML
+    public void initialize() {
+    }
+
+    @javafx.fxml.FXML
+    public void Back(ActionEvent actionEvent) {
+    }
+
+    @javafx.fxml.FXML
+    public void Send(ActionEvent actionEvent) {
+    }
+}
