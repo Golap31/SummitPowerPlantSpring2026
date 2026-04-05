@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.powercompany_2430798.InventoryOfficer.Controller.AddNewSupplierController">
+   <children>
+      <TextField fx:id="txtSupplierId" layoutX="104.0" layoutY="64.0" text="Supplier Id" />
+      <TextField fx:id="txtSupplierName" layoutX="104.0" layoutY="108.0" text="Supplier Name" />
+      <TextField fx:id="txtAddress" layoutX="104.0" layoutY="200.0" text="Address" />
+      <TextField fx:id="txtContactName" layoutX="104.0" layoutY="154.0" text="Contact Name" />
+      <ComboBox fx:id="cmbCategory" layoutX="104.0" layoutY="244.0" prefWidth="150.0" promptText="Category" />
+      <Button layoutX="328.0" layoutY="64.0" mnemonicParsing="false" onAction="#AddSupplier" text="Add Supplier" />
+      <Button layoutX="328.0" layoutY="108.0" mnemonicParsing="false" onAction="#BackToMenu" text="Back To Menu" />
+   </children>
+</AnchorPane>

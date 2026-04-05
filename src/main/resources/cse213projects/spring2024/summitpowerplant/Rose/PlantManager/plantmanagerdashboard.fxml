@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane fx:id="PlantManagerDashboardBP" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="450.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.PlantManager.plantmanagerdashboardController">
+    <left>
+        <VBox prefHeight="450.0" prefWidth="250.0" BorderPane.alignment="CENTER">
+            <children>
+                <MenuBar>
+                    <menus>
+                        <Menu mnemonicParsing="false" text="File">
+                            <items>
+                                <MenuItem mnemonicParsing="false" text="Close" />
+                            </items>
+                        </Menu>
+                        <Menu mnemonicParsing="false" text="Edit">
+                            <items>
+                                <MenuItem mnemonicParsing="false" text="Delete" />
+                            </items>
+                        </Menu>
+                        <Menu mnemonicParsing="false" text="Help">
+                            <items>
+                                <MenuItem mnemonicParsing="false" text="About" />
+                            </items>
+                        </Menu>
+                    </menus>
+                </MenuBar>
+                <Button mnemonicParsing="false" onAction="#DashboardOnClick" prefHeight="26.0" prefWidth="254.0" text="DashBoard" />
+                <Button mnemonicParsing="false" onAction="#viewpowergenerationsummaryOnClick" prefHeight="26.0" prefWidth="254.0" text="View and Add Power Genertion Summary " />
+                <Button mnemonicParsing="false" onAction="#viewfaultyreports" prefHeight="26.0" prefWidth="250.0" text="View Faulty Reports " />
+                <Button mnemonicParsing="false" onAction="#viewunitstatusOnClick" prefHeight="26.0" prefWidth="258.0" text="View Unit Status " />
+                <Button mnemonicParsing="false" onAction="#ManageLeaveRequestsOnClick" prefHeight="26.0" prefWidth="260.0" text="Manage Leave Requests" />
+                <Button mnemonicParsing="false" onAction="#assigntasksOnClick" prefHeight="26.0" prefWidth="264.0" text="Assign Task/Roles " />
+                <Button mnemonicParsing="false" onAction="#sendinstructionsOnClick" prefHeight="26.0" prefWidth="255.0" text="Send Instructions " />
+                <Button mnemonicParsing="false" onAction="#viewreportsofemployeesOnClick" prefHeight="26.0" prefWidth="276.0" text="View Reports of Employees work summary" />
+                <Button mnemonicParsing="false" onAction="#logoutOnClick" prefHeight="26.0" prefWidth="282.0" text="Logout" />
+            </children>
+        </VBox>
+    </left>
+    <center>
+        <AnchorPane prefHeight="450.0" prefWidth="584.0" BorderPane.alignment="CENTER">
+            <children>
+                <Label layoutX="127.0" layoutY="31.0" prefHeight="18.0" prefWidth="206.0" text="Plant Manager Dashboard " />
+                <Label layoutX="39.0" layoutY="115.0" prefHeight="18.0" prefWidth="206.0" text="Welcome " />
+                <ImageView fitHeight="114.0" fitWidth="98.0" layoutX="386.0" layoutY="24.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../../../../Media/user.png" />
+                    </image>
+                </ImageView>
+            </children></AnchorPane>
+    </center>
+</BorderPane>

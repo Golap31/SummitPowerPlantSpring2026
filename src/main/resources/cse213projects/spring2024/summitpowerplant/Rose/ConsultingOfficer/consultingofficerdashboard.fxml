@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane fx:id="ConsultingOfficerDashboardBP" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="450.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.ConsultingOfficer.consultingofficerdashboardController">
+    <left>
+        <VBox prefHeight="450.0" prefWidth="250.0" BorderPane.alignment="CENTER">
+            <children>
+                <MenuBar>
+                    <menus>
+                        <Menu mnemonicParsing="false" text="File">
+                            <items>
+                                <MenuItem mnemonicParsing="false" text="Close" />
+                            </items>
+                        </Menu>
+                        <Menu mnemonicParsing="false" text="Edit">
+                            <items>
+                                <MenuItem mnemonicParsing="false" text="Delete" />
+                            </items>
+                        </Menu>
+                        <Menu mnemonicParsing="false" text="Help">
+                            <items>
+                                <MenuItem mnemonicParsing="false" text="About" />
+                            </items>
+                        </Menu>
+                    </menus>
+                </MenuBar>
+                <Button mnemonicParsing="false" onAction="#DashboardOnClick" prefHeight="26.0" prefWidth="206.0" text="DashBoard" />
+                <Button mnemonicParsing="false" onAction="#enterpowergenerationreadingsOnClick" prefHeight="26.0" prefWidth="206.0" text="Enter Power Generation readings" />
+                <Button mnemonicParsing="false" onAction="#addoperatornotesOnClick" prefHeight="26.0" prefWidth="206.0" text="Add Operator Notes " />
+                <Button mnemonicParsing="false" onAction="#viewallunitstausesOnClick" prefHeight="26.0" prefWidth="206.0" text="View All Unit Statuses" />
+            <Button mnemonicParsing="false" onAction="#updateunitstatusesOnClick" prefHeight="26.0" prefWidth="206.0" text="Update Unit Status " />
+            <Button mnemonicParsing="false" onAction="#submitshiftsummaryOnClick" prefHeight="26.0" prefWidth="208.0" text="Submit Shift Summary" />
+            <Button mnemonicParsing="false" onAction="#confirmsystemreadinesschecklistOnClick" prefHeight="26.0" prefWidth="208.0" text="Confirm System Readiness Checklist" />
+            <Button mnemonicParsing="false" onAction="#viewinstructionsOnClick" prefHeight="26.0" prefWidth="209.0" text="View Instructions " />
+            <Button mnemonicParsing="false" onAction="#logoutOnClick" prefHeight="26.0" prefWidth="208.0" text="Logout" />
+            </children>
+        </VBox>
+    </left>
+    <center>
+        <AnchorPane prefHeight="450.0" prefWidth="584.0" BorderPane.alignment="CENTER">
+            <children>
+                <Label layoutX="127.0" layoutY="31.0" prefHeight="18.0" prefWidth="206.0" text="Consulting Officer Dashboard " />
+                <Label layoutX="39.0" layoutY="115.0" prefHeight="18.0" prefWidth="206.0" text="Welcome " />
+                <ImageView fitHeight="114.0" fitWidth="98.0" layoutX="386.0" layoutY="24.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../../../../Media/user.png" />
+                    </image>
+                </ImageView>
+            </children></AnchorPane>
+    </center>
+</BorderPane>
