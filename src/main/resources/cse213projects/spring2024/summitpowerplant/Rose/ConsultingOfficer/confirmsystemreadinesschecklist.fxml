@@ -7,7 +7,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 
 
-<AnchorPane prefHeight="643.0" prefWidth="772.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.ConsultingOfficer.ConfirmsystemreadinesschecklistController">
+<AnchorPane prefHeight="643.0" prefWidth="772.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.Rose.ConsultingOfficer.ConfirmsystemreadinesschecklistController">
    <children>
       <Label layoutX="201.0" layoutY="27.0" prefHeight="18.0" prefWidth="154.0" text="System Readiness Checklist" />
       <Label layoutX="46.0" layoutY="67.0" prefHeight="18.0" prefWidth="77.0" text="Checklist ID" />

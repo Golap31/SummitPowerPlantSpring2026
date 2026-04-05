@@ -1,4 +1,4 @@
-package com.example.powercompany_2430798.QualityControlOfficer.Controller;
+package cse213projects.spring2024.summitpowerplant.Rose.Happy.QualityControlOfficer.Controller;
 
 public class SendNotificationController
 {

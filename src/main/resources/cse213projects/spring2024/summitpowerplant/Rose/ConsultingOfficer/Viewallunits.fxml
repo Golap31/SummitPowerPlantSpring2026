@@ -10,7 +10,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 
 
-<AnchorPane prefHeight="577.0" prefWidth="790.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.ConsultingOfficer.ViewallunitsController">
+<AnchorPane prefHeight="577.0" prefWidth="790.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.Rose.ConsultingOfficer.ViewallunitsController">
    <children>
       <Label layoutX="360.0" layoutY="35.0" prefHeight="18.0" prefWidth="127.0" text="View all Units " />
       <Label layoutX="72.0" layoutY="87.0" prefHeight="18.0" prefWidth="127.0" text="Unit ID" />

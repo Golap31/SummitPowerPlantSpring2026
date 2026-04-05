@@ -9,7 +9,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 
 
-<AnchorPane prefHeight="532.0" prefWidth="724.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.PlantManager.ViewcurrentunitstatusController">
+<AnchorPane prefHeight="532.0" prefWidth="724.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.Rose.PlantManager.ViewcurrentunitstatusController">
    <children>
       <Label layoutX="298.0" layoutY="23.0" text="Current Unit Status " />
       <Label layoutX="93.0" layoutY="79.0" prefHeight="18.0" prefWidth="105.0" text="Unit ID" />

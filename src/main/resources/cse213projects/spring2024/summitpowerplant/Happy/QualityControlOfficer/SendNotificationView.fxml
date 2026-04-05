@@ -7,7 +7,7 @@
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.powercompany_2430798.QualityControlOfficer.Controller.SendNotificationController">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.Rose.Happy.QualityControlOfficer.Controller.SendNotificationController">
    <children>
       <ComboBox fx:id="cmbReciverId" layoutX="41.0" layoutY="63.0" prefWidth="150.0" promptText="Reciver Id" />
       <ComboBox fx:id="cmbItemId" layoutX="209.0" layoutY="63.0" prefWidth="150.0" promptText="Item Id" />

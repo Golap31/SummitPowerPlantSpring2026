@@ -1,4 +1,4 @@
-package cse213projects.spring2024.summitpowerplant.PlantManager;
+package cse213projects.spring2024.summitpowerplant.Rose.PlantManager;
 
 import javafx.event.ActionEvent;
 import javafx.scene.control.*;

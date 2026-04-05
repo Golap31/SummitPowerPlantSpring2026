@@ -1,4 +1,4 @@
-package cse213projects.spring2024.summitpowerplant.ConsultingOfficer;
+package cse213projects.spring2024.summitpowerplant.Rose.ConsultingOfficer;
 
 import javafx.event.ActionEvent;
 import javafx.scene.control.*;

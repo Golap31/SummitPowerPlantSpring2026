@@ -61,7 +61,7 @@
                         <id>default-cli</id>
                         <configuration>
                             <mainClass>
-                                cse213projects.spring2024.summitpowerplant/cse213projects.spring2024.summitpowerplant.HelloApplication
+                                cse213projects.spring2024.summitpowerplant/cse213projects.spring2024.summitpowerplant.Rose.HelloApplication
                             </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>

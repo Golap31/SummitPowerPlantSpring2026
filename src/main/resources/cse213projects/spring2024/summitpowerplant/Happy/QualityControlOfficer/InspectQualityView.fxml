@@ -5,7 +5,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.powercompany_2430798.QualityControlOfficer.Controller.InspectQualityController">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.Rose.Happy.QualityControlOfficer.Controller.InspectQualityController">
    <children>
       <ComboBox fx:id="cmbProductId" layoutX="76.0" layoutY="76.0" prefWidth="150.0" promptText="Product Id" />
       <Button layoutX="274.0" layoutY="76.0" mnemonicParsing="false" onAction="#Save" text="Save" />

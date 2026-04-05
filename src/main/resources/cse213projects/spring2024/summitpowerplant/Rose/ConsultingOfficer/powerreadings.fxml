@@ -8,7 +8,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.ConsultingOfficer.PowerreadingsController">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.Rose.ConsultingOfficer.PowerreadingsController">
    <children>
       <Label layoutX="257.0" layoutY="24.0" text="Power Readings " />
       <Label layoutX="33.0" layoutY="57.0" prefHeight="18.0" prefWidth="142.0" text="Reading ID" />

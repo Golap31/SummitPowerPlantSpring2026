@@ -8,7 +8,7 @@
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 
-<AnchorPane prefHeight="557.0" prefWidth="718.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.PlantManager.ViewpowergenerationsummaryController">
+<AnchorPane prefHeight="557.0" prefWidth="718.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.Rose.PlantManager.ViewpowergenerationsummaryController">
    <children>
       <Label layoutX="194.0" layoutY="24.0" prefHeight="18.0" prefWidth="217.0" text="Power Generation Readings " />
       <Label layoutX="84.0" layoutY="78.0" prefHeight="18.0" prefWidth="111.0" text="Summary ID" />

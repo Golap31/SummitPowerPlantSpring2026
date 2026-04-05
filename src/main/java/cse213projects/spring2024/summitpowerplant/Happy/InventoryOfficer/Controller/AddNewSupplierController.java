@@ -1,4 +1,4 @@
-package com.example.powercompany_2430798.InventoryOfficer.Controller;
+package cse213projects.spring2024.summitpowerplant.Rose.Happy.InventoryOfficer.Controller;
 
 public class AddNewSupplierController {
     @javafx.fxml.FXML

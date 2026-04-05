@@ -8,7 +8,7 @@
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 
-<AnchorPane prefHeight="609.0" prefWidth="795.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.PlantManager.LeaveRequestsController">
+<AnchorPane prefHeight="609.0" prefWidth="795.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.Rose.PlantManager.LeaveRequestsController">
    <children>
       <Label layoutX="272.0" layoutY="31.0" prefHeight="18.0" prefWidth="122.0" text="Leave Requests " />
       <Label layoutX="75.0" layoutY="72.0" prefHeight="18.0" prefWidth="122.0" text="Employee ID " />
