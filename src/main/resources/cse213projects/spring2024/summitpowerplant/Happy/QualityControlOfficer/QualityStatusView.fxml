@@ -4,7 +4,7 @@
 <?import javafx.scene.control.TableView?>
 <?import javafx.scene.layout.AnchorPane?>
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.Rose.Happy.QualityControlOfficer.Controller.QualityStatusController">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.Happy.QualityControlOfficer.Controller.QualityStatusController">
    <children>
       <TableView fx:id="tableView" layoutX="20.0" layoutY="74.0" prefHeight="200.0" prefWidth="565.0">
         <columns>

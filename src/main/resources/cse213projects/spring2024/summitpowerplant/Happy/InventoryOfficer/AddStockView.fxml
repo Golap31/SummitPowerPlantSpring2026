@@ -6,7 +6,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.Rose.Happy.InventoryOfficer.Controller.AddStockController">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213projects.spring2024.summitpowerplant.Happy.InventoryOfficer.Controller.AddStockController">
    <children>
       <TextField fx:id="txtItemId" layoutX="133.0" layoutY="43.0" text="Item Id" />
       <TextField fx:id="txtItemName" layoutX="133.0" layoutY="82.0" text="Item Name" />
