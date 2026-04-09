@@ -1,35 +1,27 @@
 package cse213projects.spring2024.summitpowerplant.Happy.InventoryOfficer.Controller;
-import javafx.event.*;
-import javafx.scene.control.*;
 
-public class UpdateStockController
-{
-    @javafx.fxml.FXML
-    private TextField txtStockType;
-    @javafx.fxml.FXML
-    private TextField txtThresholdLocation;
-    @javafx.fxml.FXML
-    private TextField txtItemId;
-    @javafx.fxml.FXML
-    private TextField txtQuantity;
-    @javafx.fxml.FXML
-    private TextField txtItemName;
-    @javafx.fxml.FXML
-    private ComboBox cmbStorageLocation;
-    @javafx.fxml.FXML
-    private ComboBox cmbQualityStatus;
-    @javafx.fxml.FXML
-    private ComboBox cmbSupplierName;
+import cse213projects.spring2024.summitpowerplant.Happy.InventoryOfficer.Model.InventoryOfficer;
+import cse213projects.spring2024.summitpowerplant.Happy.InventoryOfficer.Model.StockItem;
+import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
+import javafx.scene.control.ComboBox;
+import javafx.scene.control.TextField;
 
-    @javafx.fxml.FXML
-    public void initialize() {
+public class UpdateStockController {
+    @FXML private TextField txtItemId, txtItemName, txtQuantity, txtStockType, txtThresholdLocation;
+    @FXML private ComboBox<String> cmbSupplierName, cmbStorageLocation, cmbQualityStatus;
+
+    private InventoryOfficer officer = new InventoryOfficer();
+
+    @FXML
+    void UpdateStockItem(ActionEvent event) {
+        StockItem updatedItem = new StockItem(
+                txtItemId.getText(), txtItemName.getText(), Integer.parseInt(txtQuantity.getText()),
+                cmbSupplierName.getValue(), txtStockType.getText(), cmbStorageLocation.getValue(),
+                Integer.parseInt(txtThresholdLocation.getText()), cmbQualityStatus.getValue()
+        );
+        officer.addStockItem(updatedItem); // Re-using add logic for update/save [cite: 9, 44]
     }
 
-    @javafx.fxml.FXML
-    public void BackToMenu(ActionEvent actionEvent) {
-    }
-
-    @javafx.fxml.FXML
-    public void UpdateStockItem(ActionEvent actionEvent) {
-    }
+    @FXML void BackToMenu(ActionEvent event) { /* Navigation logic */ }
 }

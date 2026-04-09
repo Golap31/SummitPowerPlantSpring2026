@@ -1,23 +1,25 @@
 package cse213projects.spring2024.summitpowerplant.Happy.QualityControlOfficer.Controller;
 
-import javafx.event.*;
-import javafx.scene.control.*;
+import cse213projects.spring2024.summitpowerplant.Happy.QualityControlOfficer.Model.InspectionRecord;
+import cse213projects.spring2024.summitpowerplant.Happy.QualityControlOfficer.Model.QualityControlOfficer;
+import javafx.collections.FXCollections;
+import javafx.fxml.FXML;
+import javafx.scene.control.TableColumn;
+import javafx.scene.control.TableView;
+import javafx.scene.control.cell.PropertyValueFactory;
 
-public class QualityInspectionHistoryController
-{
-    @javafx.fxml.FXML
-    private TableColumn collItemName;
-    @javafx.fxml.FXML
-    private TableView tableItem;
-    @javafx.fxml.FXML
-    private TableColumn collItemId;
-    @javafx.fxml.FXML
-    private TableColumn collInspectionDate;
-    @javafx.fxml.FXML
-    private TableColumn collQualityStatus;
-    @javafx.fxml.FXML
-    private TableColumn collofficerId;
+public class QualityInspectionHistoryController {
+    @FXML private TableView<InspectionRecord> tableItem;
+    @FXML private TableColumn<InspectionRecord, String> collItemId, collItemName, collofficerId, collQualityStatus, collInspectionDate;
 
-    @javafx.fxml.FXML
+    @FXML
     public void initialize() {
-    }}
+        collItemId.setCellValueFactory(new PropertyValueFactory<>("itemId"));
+        collItemName.setCellValueFactory(new PropertyValueFactory<>("itemName"));
+        collofficerId.setCellValueFactory(new PropertyValueFactory<>("officerId"));
+        collInspectionDate.setCellValueFactory(new PropertyValueFactory<>("inspectionDate"));
+        collQualityStatus.setCellValueFactory(new PropertyValueFactory<>("status"));
+
+        tableItem.setItems(FXCollections.observableArrayList(QualityControlOfficer.getInspectionHistory()));
+    }
+}

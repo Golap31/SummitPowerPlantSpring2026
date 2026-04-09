@@ -1,24 +1,30 @@
 package cse213projects.spring2024.summitpowerplant.Happy.QualityControlOfficer.Controller;
 
-import javafx.event.*;
-import javafx.scene.control.*;
+import cse213projects.spring2024.summitpowerplant.Happy.QualityControlOfficer.Model.Product;
+import cse213projects.spring2024.summitpowerplant.Happy.QualityControlOfficer.Model.QualityControlOfficer;
+import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
+import javafx.scene.control.ComboBox;
 
-public class InspectQualityController
-{
-    @javafx.fxml.FXML
-    private ComboBox cmbQuality;
-    @javafx.fxml.FXML
-    private ComboBox cmbProductId;
+public class InspectQualityController {
+    @FXML private ComboBox<String> cmbQuality;
+    @FXML private ComboBox<String> cmbProductId;
 
-    @javafx.fxml.FXML
+    @FXML
     public void initialize() {
+        cmbQuality.getItems().addAll("Excellent", "Good", "Average", "Poor", "Damaged");
+        for (Product p : QualityControlOfficer.getInventory()) {
+            cmbProductId.getItems().add(p.getProductId());
+        }
     }
 
-    @javafx.fxml.FXML
-    public void BackToMenu(ActionEvent actionEvent) {
-    }
-
-    @javafx.fxml.FXML
+    @FXML
     public void Save(ActionEvent actionEvent) {
+        QualityControlOfficer.updateProductQuality(cmbProductId.getValue(), cmbQuality.getValue());
+    }
+
+    @FXML
+    public void BackToMenu(ActionEvent actionEvent) {
+        // Scene switching logic
     }
 }

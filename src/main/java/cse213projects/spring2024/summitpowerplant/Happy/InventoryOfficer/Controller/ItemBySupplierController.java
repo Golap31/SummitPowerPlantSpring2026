@@ -1,38 +1,21 @@
 package cse213projects.spring2024.summitpowerplant.Happy.InventoryOfficer.Controller;
 
+import cse213projects.spring2024.summitpowerplant.Happy.InventoryOfficer.Model.InventoryOfficer;
+import cse213projects.spring2024.summitpowerplant.Happy.InventoryOfficer.Model.StockItem;
 import javafx.event.*;
+import javafx.fxml.FXML;
 import javafx.scene.control.*;
+public class ItemBySupplierController {
+    @FXML
+    private ComboBox<String> cmbSupplierId;
+    @FXML private TableView<StockItem> tableItem;
 
-public class ItemBySupplierController
-{
-    @javafx.fxml.FXML
-    private TableColumn collStorageLocation;
-    @javafx.fxml.FXML
-    private TableColumn collThresholdLevel;
-    @javafx.fxml.FXML
-    private TableColumn collItemName;
-    @javafx.fxml.FXML
-    private TableColumn collStockType;
-    @javafx.fxml.FXML
-    private TableView tableItem;
-    @javafx.fxml.FXML
-    private TableColumn collItemId;
-    @javafx.fxml.FXML
-    private TableColumn collQualityStatus;
-    @javafx.fxml.FXML
-    private ComboBox cmbSupplierId;
-    @javafx.fxml.FXML
-    private TableColumn collQuantity;
+    private InventoryOfficer officer = new InventoryOfficer();
 
-    @javafx.fxml.FXML
-    public void initialize() {
+    @FXML
+    void Load(ActionEvent event) {
+        // Filters items by the selected supplier [cite: 16]
+        tableItem.getItems().setAll(officer.stockBySupplier(cmbSupplierId.getValue()));
     }
-
-    @javafx.fxml.FXML
-    public void Load(ActionEvent actionEvent) {
-    }
-
-    @javafx.fxml.FXML
-    public void BackToMenu(ActionEvent actionEvent) {
-    }
+    @FXML void BackToMenu(ActionEvent event) { /* Logic */ }
 }

@@ -1,26 +1,30 @@
 package cse213projects.spring2024.summitpowerplant.Happy.QualityControlOfficer.Controller;
 
-import javafx.event.*;
-import javafx.scene.control.*;
+import cse213projects.spring2024.summitpowerplant.Happy.QualityControlOfficer.Model.Product;
+import cse213projects.spring2024.summitpowerplant.Happy.QualityControlOfficer.Model.QualityControlOfficer;
+import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
+import javafx.scene.control.ComboBox;
+import javafx.scene.control.TextField;
 
-public class ReportDefectcontroller
-{
-    @javafx.fxml.FXML
-    private ComboBox cmbProductId;
-    @javafx.fxml.FXML
-    private TextField txtDefect;
-    @javafx.fxml.FXML
-    private TextField txtProductName;
+public class ReportDefectcontroller {
+    @FXML private ComboBox<String> cmbProductId;
+    @FXML private TextField txtDefect, txtProductName;
 
-    @javafx.fxml.FXML
+    @FXML
     public void initialize() {
+        for (Product p : QualityControlOfficer.getInventory()) {
+            cmbProductId.getItems().add(p.getProductId());
+        }
     }
 
-    @javafx.fxml.FXML
+    @FXML
     public void ReportDefect(ActionEvent actionEvent) {
+        QualityControlOfficer.reportProductDefect(cmbProductId.getValue(), txtProductName.getText(), txtDefect.getText());
     }
 
-    @javafx.fxml.FXML
+    @FXML
     public void Back(ActionEvent actionEvent) {
+        // Scene switching logic
     }
 }

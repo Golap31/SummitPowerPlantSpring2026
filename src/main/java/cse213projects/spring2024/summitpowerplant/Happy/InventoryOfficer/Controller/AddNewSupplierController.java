@@ -1,25 +1,30 @@
 package cse213projects.spring2024.summitpowerplant.Happy.InventoryOfficer.Controller;
 
-import javafx.event.*;
+import cse213projects.spring2024.summitpowerplant.Happy.InventoryOfficer.Model.InventoryOfficer;
+import cse213projects.spring2024.summitpowerplant.Happy.InventoryOfficer.Model.Supplier;
+import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
 import javafx.scene.control.*;
 
 public class AddNewSupplierController {
-    @javafx.fxml.FXML
-    private TextField txtSupplierName;
-    @javafx.fxml.FXML
-    private ComboBox cmbCategory;
-    @javafx.fxml.FXML
-    private TextField txtAddress;
-    @javafx.fxml.FXML
-    private TextField txtSupplierId;
-    @javafx.fxml.FXML
-    private TextField txtContactName;
+    @FXML private TextField txtSupplierId, txtSupplierName, txtAddress, txtContactName;
+    @FXML private ComboBox<String> cmbCategory;
 
-    @javafx.fxml.FXML
-    public void BackToMenu(ActionEvent actionEvent) {
+    private InventoryOfficer officer = new InventoryOfficer();
+
+    @FXML
+    public void initialize() {
+        cmbCategory.getItems().addAll("Electrical", "Mechanical", "Fuel");
     }
 
-    @javafx.fxml.FXML
-    public void AddSupplier(ActionEvent actionEvent) {
+    @FXML
+    void AddSupplier(ActionEvent event) {
+        Supplier s = new Supplier(
+                txtSupplierId.getText(), txtSupplierName.getText(),
+                txtContactName.getText(), txtAddress.getText(), cmbCategory.getValue()
+        );
+        officer.addNewSupplier(s); //
     }
+
+    @FXML void BackToMenu(ActionEvent event) { /* Scene Switch Logic */ }
 }

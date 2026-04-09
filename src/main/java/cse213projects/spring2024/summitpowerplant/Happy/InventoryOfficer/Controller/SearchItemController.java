@@ -1,30 +1,22 @@
 package cse213projects.spring2024.summitpowerplant.Happy.InventoryOfficer.Controller;
-import javafx.event.*;
+
+import cse213projects.spring2024.summitpowerplant.Happy.InventoryOfficer.Model.InventoryOfficer;
+import cse213projects.spring2024.summitpowerplant.Happy.InventoryOfficer.Model.StockItem;
+import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
 import javafx.scene.control.*;
 
-public class SearchItemController
-{
-    @javafx.fxml.FXML
-    private TableColumn collStorageLocation;
-    @javafx.fxml.FXML
-    private TableColumn collThresholdLevel;
-    @javafx.fxml.FXML
-    private TableColumn collItemName;
-    @javafx.fxml.FXML
-    private TableColumn collStockType;
-    @javafx.fxml.FXML
-    private TableView tableItem;
-    @javafx.fxml.FXML
-    private TableColumn collSupplierName;
-    @javafx.fxml.FXML
+public class SearchItemController {
+    @FXML
     private TextField txtFilterItem;
-    @javafx.fxml.FXML
-    private TableColumn collItemId;
-    @javafx.fxml.FXML
-    private TableColumn collQualityStatus;
-    @javafx.fxml.FXML
-    private TableColumn collQuantity;
+    @FXML private TableView<StockItem> tableItem;
+    @FXML private TableColumn<StockItem, String> collItemId, collItemName, collQuantity, collStockType, collSupplierName, collStorageLocation, collThresholdLevel, collQualityStatus;
 
-    @javafx.fxml.FXML
-    public void initialize() {
-    }}
+    private InventoryOfficer officer = new InventoryOfficer();
+
+    @FXML
+    void Search(ActionEvent event) {
+        // Use the officer's search method [cite: 14]
+        tableItem.getItems().setAll(officer.searchStockItem(txtFilterItem.getText()));
+    }
+}
