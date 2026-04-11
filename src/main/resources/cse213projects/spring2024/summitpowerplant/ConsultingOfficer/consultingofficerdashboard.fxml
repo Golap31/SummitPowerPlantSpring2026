@@ -38,10 +38,8 @@
                 <Button mnemonicParsing="false" onAction="#enterpowergenerationreadingsOnClick" prefHeight="26.0" prefWidth="206.0" text="Enter Power Generation readings" />
                 <Button mnemonicParsing="false" onAction="#addoperatornotesOnClick" prefHeight="26.0" prefWidth="206.0" text="Add Operator Notes " />
                 <Button mnemonicParsing="false" onAction="#viewallunitstausesOnClick" prefHeight="26.0" prefWidth="206.0" text="View All Unit Statuses" />
-            <Button mnemonicParsing="false" onAction="#updateunitstatusesOnClick" prefHeight="26.0" prefWidth="206.0" text="Update Unit Status " />
             <Button mnemonicParsing="false" onAction="#submitshiftsummaryOnClick" prefHeight="26.0" prefWidth="208.0" text="Submit Shift Summary" />
             <Button mnemonicParsing="false" onAction="#confirmsystemreadinesschecklistOnClick" prefHeight="26.0" prefWidth="208.0" text="Confirm System Readiness Checklist" />
-            <Button mnemonicParsing="false" onAction="#viewinstructionsOnClick" prefHeight="26.0" prefWidth="209.0" text="View Instructions " />
             <Button mnemonicParsing="false" onAction="#logoutOnClick" prefHeight="26.0" prefWidth="208.0" text="Logout" />
             </children>
         </VBox>

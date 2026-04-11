@@ -32,4 +32,5 @@
     <Button layoutX="296.0" layoutY="204.0" mnemonicParsing="false" onAction="#addOnClick" text="Add" />
     <Button layoutX="529.0" layoutY="488.0" mnemonicParsing="false" onAction="#viewOnClick" text="View " />
     <Button layoutX="612.0" layoutY="488.0" mnemonicParsing="false" onAction="#backOnClick" text="Back " />
+   <Label fx:id="outputlabel" layoutX="374.0" layoutY="207.0" prefHeight="18.0" prefWidth="181.0" />
 </AnchorPane>

@@ -36,5 +36,6 @@
       <TextField fx:id="taskTitleTF" layoutX="472.0" layoutY="71.0" />
       <TextField fx:id="remarksTF" layoutX="472.0" layoutY="118.0" />
       <DatePicker fx:id="assigneddateDP" layoutX="500.0" layoutY="169.0" />
+      <Label fx:id="outputlabel" layoutX="331.0" layoutY="220.0" prefHeight="18.0" prefWidth="202.0" text="Assign Tasks " />
    </children>
 </AnchorPane>

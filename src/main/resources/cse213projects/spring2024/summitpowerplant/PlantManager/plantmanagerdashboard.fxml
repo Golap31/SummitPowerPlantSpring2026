@@ -37,11 +37,9 @@
                 <Button mnemonicParsing="false" onAction="#DashboardOnClick" prefHeight="26.0" prefWidth="254.0" text="DashBoard" />
                 <Button mnemonicParsing="false" onAction="#viewpowergenerationsummaryOnClick" prefHeight="26.0" prefWidth="254.0" text="View and Add Power Genertion Summary " />
                 <Button mnemonicParsing="false" onAction="#viewfaultyreports" prefHeight="26.0" prefWidth="250.0" text="View Faulty Reports " />
-                <Button mnemonicParsing="false" onAction="#viewunitstatusOnClick" prefHeight="26.0" prefWidth="258.0" text="View Unit Status " />
                 <Button mnemonicParsing="false" onAction="#ManageLeaveRequestsOnClick" prefHeight="26.0" prefWidth="260.0" text="Manage Leave Requests" />
                 <Button mnemonicParsing="false" onAction="#assigntasksOnClick" prefHeight="26.0" prefWidth="264.0" text="Assign Task/Roles " />
                 <Button mnemonicParsing="false" onAction="#sendinstructionsOnClick" prefHeight="26.0" prefWidth="255.0" text="Send Instructions " />
-                <Button mnemonicParsing="false" onAction="#viewreportsofemployeesOnClick" prefHeight="26.0" prefWidth="276.0" text="View Reports of Employees work summary" />
                 <Button mnemonicParsing="false" onAction="#logoutOnClick" prefHeight="26.0" prefWidth="282.0" text="Logout" />
             </children>
         </VBox>

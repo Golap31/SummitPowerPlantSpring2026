@@ -13,7 +13,7 @@ public class consultingofficerdashboardController
 {
 
     @javafx.fxml.FXML
-    private BorderPane PlantManagerDashboardBP;
+    private BorderPane ConsultingOfficerDashboardBP;
 
     @javafx.fxml.FXML
     public void initialize() {
@@ -30,63 +30,74 @@ public class consultingofficerdashboardController
         stage.show();
     }
 
-    @Deprecated
-    public void confirmsystemreadinesschecklistOnClick(ActionEvent actionEvent) {
+    @javafx.fxml.FXML
+    public void confirmsystemreadinesschecklistOnClick(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/cse213projects/spring2024/summitpowerplant/ConsultingOfficer/confirmsystemreadinesschecklist.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        Stage stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
+        // set scene
+        stage.setScene(scene);
+        // show stage
+        stage.show();
+
     }
 
     @javafx.fxml.FXML
-    public void DashboardOnClick(ActionEvent actionEvent) {
+    public void DashboardOnClick(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/cse213projects/spring2024/summitpowerplant/ConsultingOfficer/consultingofficerdashboard.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        Stage stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
+        // set scene
+        stage.setScene(scene);
+        // show stage
+        stage.show();
     }
 
-    @Deprecated
-    public void updateunitstatusesOnClick(ActionEvent actionEvent) {
-    }
 
-    @Deprecated
-    public void viewinstructionsOnClick(ActionEvent actionEvent) {
-    }
-
-    @Deprecated
-    public void viewallunitstausesOnClick(ActionEvent actionEvent) {
-    }
-
-    @Deprecated
-    public void addoperatornotesOnClick(ActionEvent actionEvent) {
-    }
-
-    @Deprecated
-    public void enterpowergenerationreadingsOnClick(ActionEvent actionEvent) {
-    }
-
-    @Deprecated
-    public void submitshiftsummaryOnClick(ActionEvent actionEvent) {
+    @javafx.fxml.FXML
+    public void viewallunitstausesOnClick(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/cse213projects/spring2024/summitpowerplant/ConsultingOfficer/Viewallunits.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        Stage stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
+        // set scene
+        stage.setScene(scene);
+        // show stage
+        stage.show();
     }
 
     @javafx.fxml.FXML
-    public void ManageLeaveRequestsOnClick(ActionEvent actionEvent) {
+    public void addoperatornotesOnClick(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/cse213projects/spring2024/summitpowerplant/ConsultingOfficer/addoperatornotes.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        Stage stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
+        // set scene
+        stage.setScene(scene);
+        // show stage
+        stage.show();
     }
 
     @javafx.fxml.FXML
-    public void viewreportsofemployeesOnClick(ActionEvent actionEvent) {
+    public void enterpowergenerationreadingsOnClick(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/cse213projects/spring2024/summitpowerplant/ConsultingOfficer/powerreadings.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        Stage stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
+        // set scene
+        stage.setScene(scene);
+        // show stage
+        stage.show();
+
     }
 
     @javafx.fxml.FXML
-    public void sendinstructionsOnClick(ActionEvent actionEvent) {
+    public void submitshiftsummaryOnClick(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/cse213projects/spring2024/summitpowerplant/ConsultingOfficer/submitshiftsummary.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        Stage stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
+        // set scene
+        stage.setScene(scene);
+        // show stage
+        stage.show();
     }
 
-    @javafx.fxml.FXML
-    public void assigntasksOnClick(ActionEvent actionEvent) {
-    }
 
-    @javafx.fxml.FXML
-    public void viewunitstatusOnClick(ActionEvent actionEvent) {
-    }
-
-    @javafx.fxml.FXML
-    public void viewpowergenerationsummaryOnClick(ActionEvent actionEvent) {
-    }
-
-    @javafx.fxml.FXML
-    public void viewfaultyreports(ActionEvent actionEvent) {
-    }
 }

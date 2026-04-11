@@ -19,7 +19,14 @@ public class plantmanagerdashboardController
     }
 
     @javafx.fxml.FXML
-    public void ManageLeaveRequestsOnClick(ActionEvent actionEvent) {
+    public void ManageLeaveRequestsOnClick(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/cse213projects/spring2024/summitpowerplant/PlantManager/LeaveRequests .fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        Stage stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
+        // set scene
+        stage.setScene(scene);
+        // show stage
+        stage.show();
     }
 
     @javafx.fxml.FXML
@@ -33,25 +40,42 @@ public class plantmanagerdashboardController
         stage.show();
     }
 
+
     @javafx.fxml.FXML
-    public void viewreportsofemployeesOnClick(ActionEvent actionEvent) {
+    public void sendinstructionsOnClick(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/cse213projects/spring2024/summitpowerplant/PlantManager/Sendinstructions.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        Stage stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
+        // set scene
+        stage.setScene(scene);
+        // show stage
+        stage.show();
+
     }
 
     @javafx.fxml.FXML
-    public void sendinstructionsOnClick(ActionEvent actionEvent) {
+    public void DashboardOnClick(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/cse213projects/spring2024/summitpowerplant/PlantManager/plantmanagerdashboard.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        Stage stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
+        // set scene
+        stage.setScene(scene);
+        // show stage
+        stage.show();
     }
 
     @javafx.fxml.FXML
-    public void DashboardOnClick(ActionEvent actionEvent) {
+    public void assigntasksOnClick(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/cse213projects/spring2024/summitpowerplant/PlantManager/AssignTasks.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        Stage stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
+        // set scene
+        stage.setScene(scene);
+        // show stage
+        stage.show();
     }
 
-    @javafx.fxml.FXML
-    public void assigntasksOnClick(ActionEvent actionEvent) {
-    }
 
-    @javafx.fxml.FXML
-    public void viewunitstatusOnClick(ActionEvent actionEvent) {
-    }
 
     @javafx.fxml.FXML
     public void viewpowergenerationsummaryOnClick(ActionEvent actionEvent) throws IOException {
@@ -65,6 +89,13 @@ public class plantmanagerdashboardController
     }
 
     @javafx.fxml.FXML
-    public void viewfaultyreports(ActionEvent actionEvent) {
+    public void viewfaultyreports(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("/cse213projects/spring2024/summitpowerplant/PlantManager/Faultyreports .fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
+        Stage stage = (Stage) ((Node)actionEvent.getSource()).getScene().getWindow();
+        // set scene
+        stage.setScene(scene);
+        // show stage
+        stage.show();
     }
 }

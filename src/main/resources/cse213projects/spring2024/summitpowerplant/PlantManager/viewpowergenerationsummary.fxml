@@ -27,8 +27,9 @@
       <TextField fx:id="totalgenerationTF" layoutX="187.0" layoutY="114.0" />
       <DatePicker fx:id="reportdataDP" layoutX="186.0" layoutY="151.0" />
       <TextField fx:id="remarksTF" layoutX="188.0" layoutY="188.0" />
-      <Button layoutX="381.0" layoutY="196.0" mnemonicParsing="false" onAction="#addOnClick" text="Add " />
+      <Button layoutX="349.0" layoutY="214.0" mnemonicParsing="false" onAction="#addOnClick" text="Add " />
       <Button layoutX="475.0" layoutY="484.0" mnemonicParsing="false" onAction="#LoadOnClick" prefHeight="26.0" prefWidth="90.0" text="Load" />
       <Button layoutX="618.0" layoutY="484.0" mnemonicParsing="false" onAction="#backOnClick" text="Back " />
+      <Label fx:id="outputlabel" layoutX="420.0" layoutY="199.0" prefHeight="47.0" prefWidth="266.0" text="Power Generation Readings " />
    </children>
 </AnchorPane>
