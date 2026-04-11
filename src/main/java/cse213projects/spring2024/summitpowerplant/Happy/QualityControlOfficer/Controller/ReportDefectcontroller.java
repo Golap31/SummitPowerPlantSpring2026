@@ -1,5 +1,6 @@
 package cse213projects.spring2024.summitpowerplant.Happy.QualityControlOfficer.Controller;
 
+import cse213projects.spring2024.summitpowerplant.Happy.InventoryOfficer.Model.StockItem;
 import cse213projects.spring2024.summitpowerplant.Happy.QualityControlOfficer.Model.Product;
 import cse213projects.spring2024.summitpowerplant.Happy.QualityControlOfficer.Model.QualityControlOfficer;
 import javafx.event.ActionEvent;
@@ -13,8 +14,8 @@ public class ReportDefectcontroller {
 
     @FXML
     public void initialize() {
-        for (Product p : QualityControlOfficer.getInventory()) {
-            cmbProductId.getItems().add(p.getProductId());
+        for (StockItem p : QualityControlOfficer.getInventory()) {
+            cmbProductId.getItems().add(p.getItemId());
         }
     }
 
